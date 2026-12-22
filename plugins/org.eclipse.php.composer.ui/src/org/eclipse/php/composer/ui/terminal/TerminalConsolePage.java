@@ -38,7 +38,6 @@ import org.eclipse.terminal.internal.control.impl.TerminalPlugin;
 import org.eclipse.terminal.internal.preferences.ITerminalConstants;
 import org.eclipse.terminal.view.ui.internal.actions.AbstractTerminalAction;
 import org.eclipse.terminal.view.ui.internal.actions.TerminalActionCopy;
-import org.eclipse.terminal.view.ui.internal.actions.TerminalActionCut;
 import org.eclipse.terminal.view.ui.internal.actions.TerminalActionPaste;
 import org.eclipse.ui.ISharedImages;
 import org.eclipse.ui.PlatformUI;
@@ -141,7 +140,6 @@ class TerminalConsolePage extends Page {
 		tViewCtrl.setInvertedColors(invert);
 
 		contextMenuManager = new MenuManager("#PopupMenu"); //$NON-NLS-1$
-		contextMenuManager.add(addAction(new TerminalActionCut(tViewCtrl)));
 		contextMenuManager.add(addAction(new TerminalActionCopy(tViewCtrl)));
 		contextMenuManager.add(addAction(new TerminalActionPaste(tViewCtrl)));
 
