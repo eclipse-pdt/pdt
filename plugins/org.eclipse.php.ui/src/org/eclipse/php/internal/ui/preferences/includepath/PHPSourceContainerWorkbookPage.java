@@ -37,13 +37,13 @@ import org.eclipse.jface.util.IPropertyChangeListener;
 import org.eclipse.jface.util.PropertyChangeEvent;
 import org.eclipse.jface.viewers.StructuredSelection;
 import org.eclipse.jface.window.Window;
+import org.eclipse.php.internal.ui.util.IChangeListener;
 import org.eclipse.swt.SWT;
 import org.eclipse.swt.events.KeyEvent;
 import org.eclipse.swt.widgets.Composite;
 import org.eclipse.swt.widgets.Control;
 import org.eclipse.swt.widgets.Shell;
 import org.eclipse.ui.INewWizard;
-import org.eclipse.ui.internal.IChangeListener;
 
 public class PHPSourceContainerWorkbookPage extends BuildPathBasePage {
 
@@ -153,8 +153,8 @@ public class PHPSourceContainerWorkbookPage extends BuildPathBasePage {
 	}
 
 	/**
-	 * Initialize container elements. This code should not be in the constructor in
-	 * order to enable extensibility
+	 * Initialize container elements. This code should not be in the constructor
+	 * in order to enable extensibility
 	 */
 	protected void initContainerElements() {
 		SourceContainerAdapter adapter = new SourceContainerAdapter();
@@ -162,8 +162,8 @@ public class PHPSourceContainerWorkbookPage extends BuildPathBasePage {
 		String[] buttonLabels;
 
 		buttonLabels = new String[] { NewWizardMessages.SourceContainerWorkbookPage_folders_add_button,
-				NewWizardMessages.SourceContainerWorkbookPage_folders_link_source_button, /* 1 */null,
-				NewWizardMessages.SourceContainerWorkbookPage_folders_edit_button,
+				NewWizardMessages.SourceContainerWorkbookPage_folders_link_source_button,
+				/* 1 */null, NewWizardMessages.SourceContainerWorkbookPage_folders_edit_button,
 				NewWizardMessages.SourceContainerWorkbookPage_folders_remove_button };
 
 		fFoldersList = new TreeListDialogField(adapter, buttonLabels, new PHPIPListLabelProvider());

@@ -25,7 +25,7 @@ import org.eclipse.dltk.internal.ui.wizards.buildpath.BPListElementAttribute;
 import org.eclipse.dltk.internal.ui.wizards.dialogfields.ListDialogField;
 import org.eclipse.php.internal.core.includepath.IncludePathManager;
 import org.eclipse.php.internal.ui.PHPUIMessages;
-import org.eclipse.ui.internal.IChangeListener;
+import org.eclipse.php.internal.ui.util.IChangeListener;
 
 public class PHPBuildPathSourcePage extends PHPSourceContainerWorkbookPage {
 
